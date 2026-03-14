@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Um convite para você</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:white;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:center;
+gap:40px;
+padding:20px;
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(10px);
+position:sticky;
+top:0;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:500;
+position:relative;
+}
+
+nav a::after{
+content:"";
+position:absolute;
+width:0%;
+height:2px;
+left:0;
+bottom:-4px;
+background:#ff4d6d;
+transition:0.3s;
+}
+
+nav a:hover::after{
+width:100%;
+}
+
+/* SECTIONS */
+
+section{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:60px 20px;
+animation:fade 1s ease;
+}
+
+@keyframes fade{
+
+from{
+opacity:0;
+transform:translateY(30px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+/* TITULO */
+
+h1{
+font-size:3rem;
+font-family:'Dancing Script',cursive;
+margin-bottom:25px;
+
+background:linear-gradient(45deg,#ff4d6d,#ff9a8b);
+-webkit-background-clip:text;
+color:transparent;
+}
+
+/* TEXTO */
+
+p{
+max-width:700px;
+line-height:1.8;
+font-size:1.1rem;
+margin-bottom:20px;
+}
+
+/* IMAGENS */
+
+.foto{
+width:280px;
+border-radius:20px;
+margin:20px;
+box-shadow:0 10px 40px rgba(0,0,0,0.4);
+transition:0.4s;
+}
+
+.foto:hover{
+transform:scale(1.05);
+}
+
+/* GALERIA */
+
+.galeria{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+/* BOTÃO */
+
+.btn{
+
+margin-top:30px;
+padding:16px 40px;
+border:none;
+border-radius:40px;
+background:linear-gradient(45deg,#ff4d6d,#ff758f);
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+
+}
+
+.btn:hover{
+
+transform:scale(1.05);
+box-shadow:0 10px 30px rgba(255,77,109,0.5);
+
+}
+
+/* VIDEO */
+
+.video-container{
+
+max-width:900px;
+width:90%;
+margin-top:30px;
+
+}
+
+video{
+
+width:100%;
+border-radius:20px;
+box-shadow:0 10px 40px rgba(0,0,0,0.5);
+
+}
+
+footer{
+text-align:center;
+padding:30px;
+opacity:0.7;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<a href="#inicio">Início</a>
+<a href="#importante">Você</a>
+<a href="#momentos">Momentos</a>
+<a href="#sentimento">Sentimento</a>
+<a href="#convite">Convite</a>
+
+</nav>
+
+
+<section id="inicio">
+
+<h1>Um convite especial</h1>
+
+<img src="img/imgfoto1.jpg" class="foto">
+
+<p>
+Esse site existe porque existem coisas que eu precisava dizer para você.
+</p>
+
+<p>
+Então antes de tudo, leia com calma.
+</p>
+
+</section>
+
+
+<section id="importante">
+
+<h1>Você é muito importante</h1>
+
+<img src="img/imgfoto2.jpg" class="foto">
+
+<p>
+Existem pessoas que passam pela nossa vida...
+</p>
+
+<p>
+E existem pessoas que mudam quem nós somos.
+</p>
+
+<p>
+Você é uma dessas pessoas.
+</p>
+
+</section>
+
+
+<section id="momentos">
+
+<h1>Nossos momentos</h1>
+
+<div class="galeria">
+
+<img src="img/imgfoto3.jpg" class="foto">
+<img src="img/imgfoto4.jpg" class="foto">
+<img src="img/imgfoto5.jpeg" class="foto">
+
+</div>
+
+<p>
+Alguns momentos simplesmente ficam guardados para sempre.
+</p>
+
+</section>
+
+
+<section id="sentimento">
+
+<h1>O que eu sinto</h1>
+
+<p>
+Eu não sei se palavras conseguem explicar exatamente
+o que eu sinto quando penso em você.
+</p>
+
+<p>
+Mas eu sei que você é alguém que eu gostaria
+de abraçar todas as oportunidades de estar perto.
+</p>
+
+<p>
+Porque algumas pessoas a gente encontra...
+</p>
+
+<p>
+E simplesmente sente que não quer perder.
+</p>
+
+</section>
+
+
+<section id="convite">
+
+<h1>Meu convite</h1>
+
+<p>
+Então eu queria te fazer um convite simples.
+</p>
+
+<p>
+Um momento.  
+Uma conversa.  
+Talvez um abraço.
+</p>
+
+<p>
+Sem pressão.  
+Sem expectativas impossíveis.
+</p>
+
+<p>
+Apenas duas pessoas tentando encontrar novamente um caminho.
+</p>
+
+<a href="#video">
+<button class="btn">
+Você aceitar viver daqui pra frente, comigo?
+</button>
+</a>
+
+</section>
+
+
+<section id="video">
+
+<h1>Antes de responder...</h1>
+
+<p>
+Eu queria que você assistisse isso.
+</p>
+
+<div class="video-container">
+
+<video controls>
+
+<source src="video/video.mp4" type="video/mp4">
+
+Seu navegador não suporta vídeo.
+
+</video>
+
+</div>
+
+</section>
+
+
+<footer>
+
+feito com carinho ❤️
+
+</footer>
+
+
+</body>
+
+</html>
